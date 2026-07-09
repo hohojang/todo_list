@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="나만의 24시간 루틴을 꾸미고 저장하는 웹사이트" />
+    <title>My 24-hour Routine</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="page-shell">
+      <section class="hero-card">
+        <div class="hero-copy">
+          <p class="eyebrow">Daily rhythm planner</p>
+          <h1>나만의 루틴을 예쁘게 관리해보세요.</h1>
+          <p class="hero-text">운동, 공부, 식사, 휴식까지 한눈에 정리하고, 변경한 내용은 브라우저에 저장됩니다.</p>
+        </div>
+        <div class="hero-badge">Mobile Friendly</div>
+      </section>
+
+      <div class="content-grid">
+        <section class="card">
+          <div class="card-header">
+            <h2>루틴 편집</h2>
+            <p>원하는 시간과 내용을 자유롭게 바꿔보세요.</p>
+          </div>
+
+          <form id="routine-form">
+            <label>
+              <span>기상</span>
+              <input type="text" id="wake" name="wake" />
+            </label>
+
+            <label>
+              <span>아침 식사</span>
+              <input type="text" id="breakfast" name="breakfast" />
+            </label>
+
+            <label>
+              <span>운동</span>
+              <input type="text" id="workout" name="workout" />
+            </label>
+
+            <label>
+              <span>샤워 / 정리</span>
+              <input type="text" id="clean" name="clean" />
+            </label>
+
+            <label>
+              <span>공부 1</span>
+              <input type="text" id="study1" name="study1" />
+            </label>
+
+            <label>
+              <span>점심 식사</span>
+              <input type="text" id="lunch" name="lunch" />
+            </label>
+
+            <label>
+              <span>런닝머신</span>
+              <input type="text" id="treadmill1" name="treadmill1" />
+            </label>
+
+            <label>
+              <span>공부 2</span>
+              <input type="text" id="study2" name="study2" />
+            </label>
+
+            <label>
+              <span>저녁 식사</span>
+              <input type="text" id="dinner" name="dinner" />
+            </label>
+
+            <label>
+              <span>런닝머신 2</span>
+              <input type="text" id="treadmill2" name="treadmill2" />
+            </label>
+
+            <label>
+              <span>공부 3</span>
+              <input type="text" id="study3" name="study3" />
+            </label>
+
+            <label>
+              <span>취침</span>
+              <input type="text" id="sleep" name="sleep" />
+            </label>
+
+            <div class="actions">
+              <button type="submit">저장하기</button>
+              <button type="button" id="reset-btn">초기화</button>
+            </div>
+            <p id="save-status" class="save-status" aria-live="polite"></p>
+          </form>
+        </section>
+
+        <section class="card preview-card">
+          <div class="card-header">
+            <h2>오늘의 루틴</h2>
+            <p>한눈에 확인하는 일정 미리보기</p>
+          </div>
+          <ul id="preview-list"></ul>
+        </section>
+      </div>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
